@@ -1,5 +1,7 @@
 <?php
-
+include('connexion.php');
+$message = "";
+$messageType = "";
 
 // 1. Handle the Form Submission (Clôturer l'emprunt)
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['confirmer_retour'])) {
